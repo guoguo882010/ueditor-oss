@@ -1,0 +1,21 @@
+{
+  "name": "guoguo882010/ueditor-oss",
+  "description": "百度编辑器图片上传到阿里云 oss",
+  "type": "library",
+  "license": "MIT",
+  "authors": [
+    {
+      "name": "47088845",
+      "email": "47088845@qq.com"
+    }
+  ],
+  "autoload": {
+    "psr-4": {
+      "RSHDSDK\\UEditorOSS\\": "src/"
+    }
+  },
+  "require": {
+    "php": ">=7.1",
+    "guoguo882010/aliyun-oss": "^1.0"
+  }
+}
